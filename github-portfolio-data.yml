@@ -174,11 +174,6 @@ projects:
     destaque: false
     descricao: "Provider-agnostic feature flag testing framework"
 
-  - repo: "douglasbonafe/python-networking-tests"
-    arm: 1                  # Languages & Frameworks
-    destaque: false
-    descricao: "Networking test utilities in Python"
-
   - repo: "douglasbonafe/llm-eval-guardrails"
     arm: 3                  # AI Engineering
     destaque: false
